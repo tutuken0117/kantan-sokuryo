@@ -1,0 +1,5 @@
+<?xml version="1.0"?><LandXML><CgPoints><CgPoint name="K1">1000 2000 10</CgPoint></CgPoints>
+<Alignments><Alignment name="本線" staStart="0" length="51.416"><CoordGeom>
+<Line><Start>1000 2030</Start><End>1020 2030</End></Line>
+<Curve rot="cw" radius="20"><Start>1020 2030</Start><Center>1020 2050</Center><End>1040 2050</End></Curve>
+</CoordGeom></Alignment></Alignments></LandXML>
